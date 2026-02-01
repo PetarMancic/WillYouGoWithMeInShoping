@@ -1,20 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8" />
     <title>💘 Valentine?</title>
     <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+  </head>
+  <body>
     <div class="container">
-        <h1>Will you be my Valentine? 💖</h1>
+      <h1>Da li želis sa mnom u nabavku u 15h? 💖</h1>
+      <h2 id="subtitle" style="color: white">Više nemaš izbora 😈</h2>
 
-        <div class="buttons">
-            <button id="yesBtn">Yes 😍</button>
-            <button id="noBtn">No 🙃</button>
+      <div class="buttons">
+        <div class="yes-wrapper">
+          <button id="yesBtn">Yes 😍</button>
+          <div id="hearts"></div>
         </div>
+
+        <div class="no-wrapper">
+          <button id="noBtn">No 🙃</button>
+          <div class="meme">😠</div>
+        </div>
+      </div>
     </div>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

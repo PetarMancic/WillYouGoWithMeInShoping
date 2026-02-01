@@ -18,9 +18,11 @@ h1 {
 }
 
 .buttons {
+  padding-top: 50px;
   display: flex;
-  gap: 20px;
+  gap: 40px;
   justify-content: center;
+  position: relative;
 }
 
 button {
@@ -40,4 +42,174 @@ button {
 #noBtn {
   background-color: #ffffff;
   color: #333;
+}
+
+.no-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dare-text {
+  color: white;
+  font-size: 14px;
+  margin-bottom: 5px;
+  animation: pulse 1.2s infinite;
+}
+
+.arrows {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 120px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.arrows span {
+  position: absolute;
+  font-size: 18px;
+  animation: bounce 1s infinite;
+}
+
+.arrows span:nth-child(1) {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.arrows span:nth-child(2) {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.arrows span:nth-child(3) {
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.arrows span:nth-child(4) {
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+h1 {
+  color: white;
+  margin-bottom: 40px;
+  transition: transform 0.3s ease;
+}
+
+#yesBtn {
+  transition: transform 0.3s ease;
+}
+
+#hearts {
+  position: absolute;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  font-size: 20px;
+  animation: floatUp 1.2s ease-out forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-80px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+.no-wrapper {
+  position: relative;
+}
+
+.meme {
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%) scale(0.8);
+  font-size: 40px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.no-wrapper:hover .meme {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
+
+.yes-wrapper {
+  position: relative;
+}
+
+#hearts {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  font-size: 18px;
+  animation: floatUp 1.2s ease-out forwards;
+}
+
+@keyframes floatUp {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-80px) scale(1.4);
+  }
+}
+
+.yesPage {
+  display: flex;
+  flex-direction: column;
+}
+
+#subtitle {
+  opacity: 0;
+  transform: translateY(20px); /* lagano pomereno dole */
+  transition:
+    opacity 1s ease,
+    transform 1s ease; /* animacija */
+}
+
+#subtitle.show {
+  opacity: 1;
+  transform: translateY(0); /* ide na svoje mesto */
 }
